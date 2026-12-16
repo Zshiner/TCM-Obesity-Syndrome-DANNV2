@@ -1,4 +1,4 @@
-# 病案数据与含病案内容的文件一律不入库（见 README「不包含的内容」）。
+# 病案数据与含病案内容的文件一律不入库（见 docs/reproduce.md「不包含的内容」）。
 # 申请到数据后放进来重跑时，这几条防止误提交。
 bishan_tizhong/data/obesity_syndrome/
 bishan_tizhong/results/llm_cache/
