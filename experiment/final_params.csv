@@ -1,0 +1,146 @@
+﻿学习器,模型,种子,参数,取值,来由
+knn,K 近邻,0,n_neighbors,49,调参选出
+knn,K 近邻,0,p,1,调参选出
+knn,K 近邻,0,weights,distance,调参选出
+knn,K 近邻,1,n_neighbors,50,调参选出
+knn,K 近邻,1,p,1,调参选出
+knn,K 近邻,1,weights,distance,调参选出
+knn,K 近邻,2,n_neighbors,43,调参选出
+knn,K 近邻,2,p,1,调参选出
+knn,K 近邻,2,weights,distance,调参选出
+knn,K 近邻,3,n_neighbors,49,调参选出
+knn,K 近邻,3,p,1,调参选出
+knn,K 近邻,3,weights,distance,调参选出
+knn,K 近邻,4,n_neighbors,46,调参选出
+knn,K 近邻,4,p,1,调参选出
+knn,K 近邻,4,weights,distance,调参选出
+decision_tree,决策树,0,criterion,gini,调参选出
+decision_tree,决策树,0,max_depth,20,调参选出
+decision_tree,决策树,0,max_features,None,调参选出
+decision_tree,决策树,0,min_samples_leaf,1,调参选出
+decision_tree,决策树,0,min_samples_split,32,调参选出
+decision_tree,决策树,1,criterion,gini,调参选出
+decision_tree,决策树,1,max_depth,16,调参选出
+decision_tree,决策树,1,max_features,0.7,调参选出
+decision_tree,决策树,1,min_samples_leaf,5,调参选出
+decision_tree,决策树,1,min_samples_split,41,调参选出
+decision_tree,决策树,2,criterion,gini,调参选出
+decision_tree,决策树,2,max_depth,14,调参选出
+decision_tree,决策树,2,max_features,0.7,调参选出
+decision_tree,决策树,2,min_samples_leaf,2,调参选出
+decision_tree,决策树,2,min_samples_split,42,调参选出
+decision_tree,决策树,3,criterion,gini,调参选出
+decision_tree,决策树,3,max_depth,25,调参选出
+decision_tree,决策树,3,max_features,None,调参选出
+decision_tree,决策树,3,min_samples_leaf,1,调参选出
+decision_tree,决策树,3,min_samples_split,26,调参选出
+decision_tree,决策树,4,criterion,gini,调参选出
+decision_tree,决策树,4,max_depth,12,调参选出
+decision_tree,决策树,4,max_features,0.5,调参选出
+decision_tree,决策树,4,min_samples_leaf,2,调参选出
+decision_tree,决策树,4,min_samples_split,34,调参选出
+random_forest,随机森林,0,bootstrap,True,调参选出
+random_forest,随机森林,0,criterion,entropy,调参选出
+random_forest,随机森林,0,max_depth,None,调参选出
+random_forest,随机森林,0,max_features,log2,调参选出
+random_forest,随机森林,0,min_samples_leaf,1,调参选出
+random_forest,随机森林,0,min_samples_split,18,调参选出
+random_forest,随机森林,0,n_estimators,1138,调参选出
+random_forest,随机森林,1,bootstrap,False,调参选出
+random_forest,随机森林,1,criterion,entropy,调参选出
+random_forest,随机森林,1,max_depth,30,调参选出
+random_forest,随机森林,1,max_features,log2,调参选出
+random_forest,随机森林,1,min_samples_leaf,1,调参选出
+random_forest,随机森林,1,min_samples_split,29,调参选出
+random_forest,随机森林,1,n_estimators,1285,调参选出
+random_forest,随机森林,2,bootstrap,True,调参选出
+random_forest,随机森林,2,criterion,gini,调参选出
+random_forest,随机森林,2,max_depth,20,调参选出
+random_forest,随机森林,2,max_features,log2,调参选出
+random_forest,随机森林,2,min_samples_leaf,1,调参选出
+random_forest,随机森林,2,min_samples_split,5,调参选出
+random_forest,随机森林,2,n_estimators,883,调参选出
+random_forest,随机森林,3,bootstrap,False,调参选出
+random_forest,随机森林,3,criterion,gini,调参选出
+random_forest,随机森林,3,max_depth,25,调参选出
+random_forest,随机森林,3,max_features,log2,调参选出
+random_forest,随机森林,3,min_samples_leaf,1,调参选出
+random_forest,随机森林,3,min_samples_split,19,调参选出
+random_forest,随机森林,3,n_estimators,1689,调参选出
+random_forest,随机森林,4,bootstrap,False,调参选出
+random_forest,随机森林,4,criterion,gini,调参选出
+random_forest,随机森林,4,max_depth,25,调参选出
+random_forest,随机森林,4,max_features,log2,调参选出
+random_forest,随机森林,4,min_samples_leaf,2,调参选出
+random_forest,随机森林,4,min_samples_split,10,调参选出
+random_forest,随机森林,4,n_estimators,811,调参选出
+extra_trees,ExtraTrees,0,bootstrap,True,调参选出
+extra_trees,ExtraTrees,0,criterion,gini,调参选出
+extra_trees,ExtraTrees,0,max_depth,20,调参选出
+extra_trees,ExtraTrees,0,max_features,log2,调参选出
+extra_trees,ExtraTrees,0,min_samples_leaf,1,调参选出
+extra_trees,ExtraTrees,0,min_samples_split,27,调参选出
+extra_trees,ExtraTrees,0,n_estimators,822,调参选出
+extra_trees,ExtraTrees,1,bootstrap,False,调参选出
+extra_trees,ExtraTrees,1,criterion,entropy,调参选出
+extra_trees,ExtraTrees,1,max_depth,50,调参选出
+extra_trees,ExtraTrees,1,max_features,log2,调参选出
+extra_trees,ExtraTrees,1,min_samples_leaf,1,调参选出
+extra_trees,ExtraTrees,1,min_samples_split,43,调参选出
+extra_trees,ExtraTrees,1,n_estimators,872,调参选出
+extra_trees,ExtraTrees,2,bootstrap,True,调参选出
+extra_trees,ExtraTrees,2,criterion,gini,调参选出
+extra_trees,ExtraTrees,2,max_depth,None,调参选出
+extra_trees,ExtraTrees,2,max_features,log2,调参选出
+extra_trees,ExtraTrees,2,min_samples_leaf,1,调参选出
+extra_trees,ExtraTrees,2,min_samples_split,18,调参选出
+extra_trees,ExtraTrees,2,n_estimators,363,调参选出
+extra_trees,ExtraTrees,3,bootstrap,True,调参选出
+extra_trees,ExtraTrees,3,criterion,entropy,调参选出
+extra_trees,ExtraTrees,3,max_depth,40,调参选出
+extra_trees,ExtraTrees,3,max_features,log2,调参选出
+extra_trees,ExtraTrees,3,min_samples_leaf,2,调参选出
+extra_trees,ExtraTrees,3,min_samples_split,34,调参选出
+extra_trees,ExtraTrees,3,n_estimators,819,调参选出
+extra_trees,ExtraTrees,4,bootstrap,True,调参选出
+extra_trees,ExtraTrees,4,criterion,gini,调参选出
+extra_trees,ExtraTrees,4,max_depth,25,调参选出
+extra_trees,ExtraTrees,4,max_features,log2,调参选出
+extra_trees,ExtraTrees,4,min_samples_leaf,1,调参选出
+extra_trees,ExtraTrees,4,min_samples_split,21,调参选出
+extra_trees,ExtraTrees,4,n_estimators,582,调参选出
+realmlp,RealMLP,0,n_cv,1,固定取值
+realmlp,RealMLP,0,n_refit,0,固定取值
+realmlp,RealMLP,1,n_cv,1,固定取值
+realmlp,RealMLP,1,n_refit,0,固定取值
+realmlp,RealMLP,2,n_cv,1,固定取值
+realmlp,RealMLP,2,n_refit,0,固定取值
+realmlp,RealMLP,3,n_cv,1,固定取值
+realmlp,RealMLP,3,n_refit,0,固定取值
+realmlp,RealMLP,4,n_cv,1,固定取值
+realmlp,RealMLP,4,n_refit,0,固定取值
+tabpfn_v3,TabPFN v3,0,ignore_pretraining_limits,False,固定取值
+tabpfn_v3,TabPFN v3,0,n_estimators,8,固定取值
+tabpfn_v3,TabPFN v3,1,ignore_pretraining_limits,False,固定取值
+tabpfn_v3,TabPFN v3,1,n_estimators,8,固定取值
+tabpfn_v3,TabPFN v3,2,ignore_pretraining_limits,False,固定取值
+tabpfn_v3,TabPFN v3,2,n_estimators,8,固定取值
+tabpfn_v3,TabPFN v3,3,ignore_pretraining_limits,False,固定取值
+tabpfn_v3,TabPFN v3,3,n_estimators,8,固定取值
+tabpfn_v3,TabPFN v3,4,ignore_pretraining_limits,False,固定取值
+tabpfn_v3,TabPFN v3,4,n_estimators,8,固定取值
+tabicl,TabICL,0,n_estimators,8,固定取值
+tabicl,TabICL,1,n_estimators,8,固定取值
+tabicl,TabICL,2,n_estimators,8,固定取值
+tabicl,TabICL,3,n_estimators,8,固定取值
+tabicl,TabICL,4,n_estimators,8,固定取值
+tabdpt,TabDPT,0,compile,False,固定取值
+tabdpt,TabDPT,0,use_flash,False,固定取值
+tabdpt,TabDPT,1,compile,False,固定取值
+tabdpt,TabDPT,1,use_flash,False,固定取值
+tabdpt,TabDPT,2,compile,False,固定取值
+tabdpt,TabDPT,2,use_flash,False,固定取值
+tabdpt,TabDPT,3,compile,False,固定取值
+tabdpt,TabDPT,3,use_flash,False,固定取值
+tabdpt,TabDPT,4,compile,False,固定取值
+tabdpt,TabDPT,4,use_flash,False,固定取值

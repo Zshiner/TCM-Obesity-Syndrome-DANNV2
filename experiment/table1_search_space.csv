@@ -1,0 +1,49 @@
+﻿模型,参数,处理,范围或取值
+K 近邻,n_neighbors,搜索,1–51（整数）
+K 近邻,weights,搜索,候选：uniform、distance
+K 近邻,p,搜索,候选：1、2
+决策树,max_depth,搜索,候选：None、2、3、4、5、6、7、8、9、10、12、14、16、18、20、25、30、40、50
+决策树,min_samples_split,搜索,2–50（整数）
+决策树,min_samples_leaf,搜索,1–50（整数）
+决策树,criterion,搜索,候选：gini、entropy
+决策树,max_features,搜索,候选：None、sqrt、log2、0.2、0.3、0.4、0.5、0.6、0.7、0.8、0.9、1
+随机森林,n_estimators,搜索,50–2000（整数）
+随机森林,max_features,搜索,候选：sqrt、log2、0.1、0.15、0.2、0.25、0.3、0.35、0.4、0.45、0.5、0.55、0.6、0.65、0.7、0.75、0.8、0.85、0.9、0.95、1
+随机森林,max_depth,搜索,候选：None、2、3、4、5、6、7、8、9、10、12、15、20、25、30、40、50
+随机森林,min_samples_split,搜索,2–50（整数）
+随机森林,min_samples_leaf,搜索,1–50（整数）
+随机森林,criterion,搜索,候选：gini、entropy
+随机森林,bootstrap,搜索,候选：True、False
+ExtraTrees,n_estimators,搜索,50–2000（整数）
+ExtraTrees,max_features,搜索,候选：sqrt、log2、0.1、0.15、0.2、0.25、0.3、0.35、0.4、0.45、0.5、0.55、0.6、0.65、0.7、0.75、0.8、0.85、0.9、0.95、1
+ExtraTrees,max_depth,搜索,候选：None、2、3、4、5、6、7、8、9、10、12、15、20、25、30、40、50
+ExtraTrees,min_samples_split,搜索,2–50（整数）
+ExtraTrees,min_samples_leaf,搜索,1–50（整数）
+ExtraTrees,criterion,搜索,候选：gini、entropy
+ExtraTrees,bootstrap,搜索,候选：False、True
+DANNV2-beta,,—,没有声明参数：全部使用模型类自己的默认值
+RealMLP,n_cv,固定,1
+RealMLP,n_refit,固定,0
+TabPFN v3,n_estimators,固定,8
+TabPFN v3,ignore_pretraining_limits,固定,False
+TabICL,n_estimators,固定,8
+TabDPT,use_flash,固定,False
+TabDPT,compile,固定,False
+DeepSeek-V4-Pro,model_id,固定,deepseek-v4-pro
+DeepSeek-V4-Pro,thinking_enabled,固定,enabled
+DeepSeek-V4-Pro,system_prompt,固定,不加系统提示
+DeepSeek-V4-Pro,temperature,省略,用模型自己的默认值
+DeepSeek-V4-Pro,top_p,省略,用模型自己的默认值
+DeepSeek-V4-Pro,max_tokens,省略,用模型自己的默认值
+GLM-5.3,model_id,固定,glm-5.3
+GLM-5.3,thinking_enabled,固定,enabled
+GLM-5.3,system_prompt,固定,不加系统提示
+GLM-5.3,temperature,省略,用模型自己的默认值
+GLM-5.3,top_p,省略,用模型自己的默认值
+GLM-5.3,max_tokens,省略,用模型自己的默认值
+Qwen3.8-Max,model_id,固定,qwen3.8-max-0902
+Qwen3.8-Max,thinking_enabled,固定,enabled
+Qwen3.8-Max,system_prompt,固定,不加系统提示
+Qwen3.8-Max,temperature,省略,用模型自己的默认值
+Qwen3.8-Max,top_p,省略,用模型自己的默认值
+Qwen3.8-Max,max_tokens,省略,用模型自己的默认值

@@ -1,0 +1,9 @@
+# 病案数据不公开，防止误提交
+data.json
+*.npz
+
+# 模型文件放 GitHub Release，不进仓库
+*.joblib
+
+__pycache__/
+*.pyc
